@@ -1,5 +1,3 @@
-# -herramientasbasicas-marin-santiago
-
 # Análisis Exploratorio de la Siniestralidad Vial en Nueva York (2020) | UTN
 
 **Autor:** Santiago Francisco Marin Berenguer — Ingeniero Civil  
